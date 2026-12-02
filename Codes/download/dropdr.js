@@ -3,6 +3,7 @@ Nama : All Downloader
 Base: https://dropr.wilz.eu.cc
 Creator: Vann Ryuichi
 Method: Get
+Note: Error Fix Sndri😹
 Source: https://whatsapp.com/channel/0029VbEP4oP545v13dU72P35
 */
 
