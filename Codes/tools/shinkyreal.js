@@ -664,16 +664,16 @@ module.exports = function (app) {
 
 //Dana
 /api/topup/dana?amount=10000&target=081234456777&wabuyer=081234456777&email=emailmu@gmail.com&qty=1
-/api/cancel/dana?code=DGMXM58L1Z0I44&target_id=081234456777
-/api/status/dana?code=DGMXM58L1Z0I44
+/api/cancel/dana?code=DGMXM58L1TYI44&target_id=081234456777
+/api/status/dana?code=DGMXM58L1TYI44
 
 //Gopay
 /api/topup/gopay?amount=10000&target=081234456777&wabuyer=081234456777&email=emailmu@gmail.com&qty=1
-/api/cancel/dana?code=DGMXM5E91A2Q19&target_id=081234456777
-/api/status/dana?code=DGMXM5E91A2Q19
+/api/cancel/dana?code=DGMXM5E91SDF19&target_id=081234456777
+/api/status/dana?code=DGMXM5E91SDF19
 
 //ShopeePay
 /api/topup/shopeepay?amount=10000&target=081234456777&wabuyer=081234456777&email=emailmu@gmail.com&qty=1
-/api/cancel/dana?code=DGMXM5E91A2Q19&target_id=081234456777
-/api/status/dana?code=DGMXM5E91A2Q19
+/api/cancel/dana?code=DGMXM5E91OPI19&target_id=081234456777
+/api/status/dana?code=DGMXM5E91OPI19
 */
